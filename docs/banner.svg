@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ARGUS — Defense proxy blocking prompt attacks &amp; redacting sensitive PII">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="52%" stop-color="#0A1124"/>
+      <stop offset="100%" stop-color="#060A14"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="embGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="14%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="88%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gridFade" cx="52%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#gridFade)"/>
+    </mask>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#38BDF8" fill-opacity="0.35"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base dark obsidian canvas -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#orb1)"/>
+    <rect width="1200" height="320" fill="url(#orb2)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)" mask="url(#gridMask)"/>
+
+    <!-- Subtle right-side geometric motif -->
+    
+            <g fill="none" stroke="#38BDF8" stroke-width="1.4" opacity="0.17">
+              <polygon points="1030,45 1070,22 1110,45 1110,91 1070,114 1030,91"/>
+              <polygon points="1110,91 1150,68 1190,91 1190,137 1150,160 1110,137"/>
+              <polygon points="950,91 990,68 1030,91 1030,137 990,160 950,137"/>
+              <polygon points="1030,137 1070,114 1110,137 1110,183 1070,206 1030,183"/>
+              <polygon points="1110,183 1150,160 1190,183 1190,229 1150,252 1110,229"/>
+            </g>
+
+    <!-- Gentle animated holographic light sweep -->
+    <rect x="-320" y="-40" width="260" height="420" fill="url(#sweepGrad)" transform="skewX(-22)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1760 0" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom ambient dual sine wave -->
+    <path d="M0 294 Q300 264 600 292 T1200 286 L1200 320 L0 320 Z" fill="url(#waveGrad)" opacity="0.22">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M0 294 Q300 264 600 292 T1200 286 L1200 320 L0 320 Z;
+                M0 286 Q300 306 600 278 T1200 296 L1200 320 L0 320 Z;
+                M0 294 Q300 264 600 292 T1200 286 L1200 320 L0 320 Z"/>
+    </path>
+    <path d="M0 302 Q320 278 640 300 T1200 292 L1200 320 L0 320 Z" fill="url(#waveGrad)" opacity="0.16">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M0 302 Q320 278 640 300 T1200 292 L1200 320 L0 320 Z;
+                M0 294 Q320 310 640 286 T1200 304 L1200 320 L0 320 Z;
+                M0 302 Q320 278 640 300 T1200 292 L1200 320 L0 320 Z"/>
+    </path>
+
+    <!-- Corner HUD reticle brackets -->
+    <g fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.45" stroke-linecap="round">
+      <path d="M24 44 V24 H44"/>
+      <path d="M1156 24 H1176 V44"/>
+      <path d="M24 276 V296 H44"/>
+      <path d="M1156 296 H1176 V276"/>
+    </g>
+
+    <!-- Top specular highlight bar -->
+    <line x1="60" y1="2" x2="1140" y2="2" stroke="url(#borderGrad)" stroke-width="2" opacity="0.85"/>
+
+    <!-- Left emblem squircle medallion -->
+    <circle cx="136" cy="156" r="82" fill="none" stroke="#10B981" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <rect x="68" y="88" width="136" height="136" rx="28" fill="#0B1328" fill-opacity="0.84" stroke="url(#embGrad)" stroke-width="2.2"/>
+    <rect x="74" y="94" width="124" height="124" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <g transform="translate(136,156)">
+      
+            <path d="M0 -33 L28 -17 L28 15 L0 33 L-28 15 L-28 -17 Z" fill="#10B981" fill-opacity="0.14" stroke="url(#embGrad)" stroke-width="2.8"/>
+            <path d="M-21 0 Q0 -16 21 0 Q0 16 -21 0 Z" fill="#07101F" stroke="#38BDF8" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="7.5" fill="#10B981" fill-opacity="0.3" stroke="#10B981" stroke-width="2.2"/>
+            <circle cx="0" cy="0" r="3" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Right-side HUD category pill -->
+    <rect x="248" y="54" width="196" height="28" rx="14" fill="#0F172A" fill-opacity="0.8" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="266" cy="68" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="279" y="72.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#10B981">LLM SECURITY GATEWAY</text>
+
+    <!-- Main display title -->
+    <text x="246" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.8" fill="url(#titleGrad)">ARGUS</text>
+
+    <!-- Crisp subtitle -->
+    <text x="248" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#CBD5E1">Defense proxy blocking prompt attacks &amp; redacting sensitive PII</text>
+
+    <!-- Dynamic tech chips -->
+    <rect x="248" y="220" width="135" height="32" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="315.5" y="241" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E2E8F0">FastAPI Async</text>
+    <rect x="395" y="220" width="159" height="32" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="474.5" y="241" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E2E8F0">OWASP LLM Top 10</text>
+    <rect x="566" y="220" width="135" height="32" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="633.5" y="241" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E2E8F0">Policy Engine</text>
+    <rect x="713" y="220" width="111" height="32" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="768.5" y="241" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#E2E8F0">SQLite WAL</text>
+  </g>
+
+  <!-- Crisp outer rounded frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+</svg>
